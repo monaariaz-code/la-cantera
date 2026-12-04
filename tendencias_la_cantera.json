@@ -1,44 +1,6 @@
 {
-  "gastronomia": [
-    {
-      "palabra_clave": "recetas",
-      "interes_promedio": 34.4,
-      "cambio_24h": -10.4
-    },
-    {
-      "palabra_clave": "restaurantes",
-      "interes_promedio": 21.2,
-      "cambio_24h": -22.5
-    },
-    {
-      "palabra_clave": "comida saludable",
-      "interes_promedio": 0.0,
-      "cambio_24h": -100.0
-    }
-  ],
-  "moda": [
-    {
-      "palabra_clave": "outfits",
-      "interes_promedio": 29.3,
-      "cambio_24h": -23.6
-    },
-    {
-      "palabra_clave": "tendencias de moda",
-      "interes_promedio": 0.0,
-      "cambio_24h": null
-    }
-  ],
-  "deporte": [
-    {
-      "palabra_clave": "gimnasio",
-      "interes_promedio": 34.5,
-      "cambio_24h": 2.1
-    },
-    {
-      "palabra_clave": "running",
-      "interes_promedio": 28.2,
-      "cambio_24h": -37.1
-    }
-  ],
-  "actualizado": "2026-12-03 15:32"
+  "gastronomia": [],
+  "moda": [],
+  "deporte": [],
+  "actualizado": "2026-12-04 21:33"
 }
