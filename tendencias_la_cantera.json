@@ -1,84 +1,84 @@
 {
   "gastronomia": [
     {
-      "palabra_clave": "postres",
-      "interes_promedio": 31.6,
-      "cambio_24h": 4.4
-    },
-    {
       "palabra_clave": "recetas",
-      "interes_promedio": 31.0,
-      "cambio_24h": -14.7
+      "interes_promedio": 44.4,
+      "cambio_24h": 8.5
     },
     {
       "palabra_clave": "restaurantes",
-      "interes_promedio": 29.4,
-      "cambio_24h": 7.7
+      "interes_promedio": 36.8,
+      "cambio_24h": 24.8
+    },
+    {
+      "palabra_clave": "postres",
+      "interes_promedio": 30.8,
+      "cambio_24h": 0.8
     },
     {
       "palabra_clave": "comida saludable",
-      "interes_promedio": 4.2,
-      "cambio_24h": 1626.2
+      "interes_promedio": 0.0,
+      "cambio_24h": -100.0
     },
     {
       "palabra_clave": "street food",
-      "interes_promedio": 4.2,
-      "cambio_24h": null
+      "interes_promedio": 0.0,
+      "cambio_24h": -100.0
     }
   ],
   "moda": [
     {
       "palabra_clave": "ropa",
-      "interes_promedio": 71.8,
-      "cambio_24h": -1.0
+      "interes_promedio": 70.9,
+      "cambio_24h": -0.7
     },
     {
       "palabra_clave": "zapatos",
-      "interes_promedio": 66.0,
-      "cambio_24h": 3.0
+      "interes_promedio": 67.3,
+      "cambio_24h": 5.2
     },
     {
       "palabra_clave": "outfits",
-      "interes_promedio": 31.8,
-      "cambio_24h": -8.3
-    },
-    {
-      "palabra_clave": "streetwear",
-      "interes_promedio": 4.6,
-      "cambio_24h": 1750.0
+      "interes_promedio": 18.7,
+      "cambio_24h": -15.7
     },
     {
       "palabra_clave": "tendencias de moda",
-      "interes_promedio": 0.0,
+      "interes_promedio": 4.2,
       "cambio_24h": null
+    },
+    {
+      "palabra_clave": "streetwear",
+      "interes_promedio": 4.2,
+      "cambio_24h": 169.1
     }
   ],
   "deporte": [
     {
       "palabra_clave": "running",
-      "interes_promedio": 35.7,
-      "cambio_24h": -20.3
+      "interes_promedio": 48.9,
+      "cambio_24h": 25.1
     },
     {
       "palabra_clave": "gimnasio",
-      "interes_promedio": 32.4,
-      "cambio_24h": 2.0
+      "interes_promedio": 32.9,
+      "cambio_24h": -13.2
     },
     {
       "palabra_clave": "yoga",
-      "interes_promedio": 26.1,
-      "cambio_24h": -8.7
+      "interes_promedio": 25.5,
+      "cambio_24h": -5.5
     },
     {
       "palabra_clave": "rutina de ejercicio",
-      "interes_promedio": 4.2,
+      "interes_promedio": 0.0,
       "cambio_24h": null
     },
     {
       "palabra_clave": "entrenamiento funcional",
-      "interes_promedio": 0.8,
-      "cambio_24h": -30.3
+      "interes_promedio": 0.0,
+      "cambio_24h": null
     }
   ],
-  "actualizado": "2026-12-05 21:01"
+  "actualizado": "2026-12-06 21:01"
 }
