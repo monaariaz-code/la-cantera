@@ -2,18 +2,18 @@
   "gastronomia": [
     {
       "palabra_clave": "restaurantes",
-      "interes_promedio": 34.0,
-      "cambio_24h": 30.2
+      "interes_promedio": 33.3,
+      "cambio_24h": 19.3
     },
     {
       "palabra_clave": "postres",
-      "interes_promedio": 30.1,
-      "cambio_24h": -16.6
+      "interes_promedio": 32.8,
+      "cambio_24h": -8.3
     },
     {
       "palabra_clave": "recetas",
-      "interes_promedio": 28.9,
-      "cambio_24h": -32.1
+      "interes_promedio": 30.9,
+      "cambio_24h": -26.6
     },
     {
       "palabra_clave": "comida saludable",
@@ -29,23 +29,23 @@
   "moda": [
     {
       "palabra_clave": "ropa",
-      "interes_promedio": 64.2,
-      "cambio_24h": -14.5
+      "interes_promedio": 70.9,
+      "cambio_24h": -4.6
     },
     {
       "palabra_clave": "zapatos",
-      "interes_promedio": 47.8,
-      "cambio_24h": -29.5
+      "interes_promedio": 54.0,
+      "cambio_24h": -17.8
     },
     {
       "palabra_clave": "outfits",
-      "interes_promedio": 26.9,
-      "cambio_24h": -4.9
+      "interes_promedio": 15.4,
+      "cambio_24h": -23.0
     },
     {
       "palabra_clave": "streetwear",
-      "interes_promedio": 2.7,
-      "cambio_24h": 102.4
+      "interes_promedio": 3.7,
+      "cambio_24h": 59.1
     },
     {
       "palabra_clave": "tendencias de moda",
@@ -55,19 +55,19 @@
   ],
   "deporte": [
     {
-      "palabra_clave": "yoga",
-      "interes_promedio": 45.7,
-      "cambio_24h": 16.1
+      "palabra_clave": "running",
+      "interes_promedio": 43.0,
+      "cambio_24h": 10.4
     },
     {
-      "palabra_clave": "running",
-      "interes_promedio": 28.2,
-      "cambio_24h": -2.0
+      "palabra_clave": "yoga",
+      "interes_promedio": 35.8,
+      "cambio_24h": -0.3
     },
     {
       "palabra_clave": "gimnasio",
-      "interes_promedio": 20.4,
-      "cambio_24h": -28.7
+      "interes_promedio": 32.6,
+      "cambio_24h": -6.2
     },
     {
       "palabra_clave": "rutina de ejercicio",
@@ -80,5 +80,5 @@
       "cambio_24h": null
     }
   ],
-  "actualizado": "2026-12-26 17:54"
+  "actualizado": "2026-12-27 18:18"
 }
