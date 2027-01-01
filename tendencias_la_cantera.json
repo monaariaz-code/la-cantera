@@ -1,24 +1,24 @@
 {
   "gastronomia": [
     {
+      "palabra_clave": "restaurantes",
+      "interes_promedio": 38.5,
+      "cambio_24h": 78.6
+    },
+    {
       "palabra_clave": "recetas",
-      "interes_promedio": 54.5,
-      "cambio_24h": 54.7
+      "interes_promedio": 30.6,
+      "cambio_24h": -21.7
     },
     {
       "palabra_clave": "postres",
-      "interes_promedio": 35.4,
-      "cambio_24h": 22.0
-    },
-    {
-      "palabra_clave": "restaurantes",
-      "interes_promedio": 32.5,
-      "cambio_24h": 3.6
+      "interes_promedio": 23.2,
+      "cambio_24h": -20.5
     },
     {
       "palabra_clave": "comida saludable",
       "interes_promedio": 0.0,
-      "cambio_24h": null
+      "cambio_24h": -100.0
     },
     {
       "palabra_clave": "street food",
@@ -29,18 +29,18 @@
   "moda": [
     {
       "palabra_clave": "ropa",
-      "interes_promedio": 78.9,
-      "cambio_24h": 5.9
+      "interes_promedio": 62.5,
+      "cambio_24h": -16.3
     },
     {
       "palabra_clave": "zapatos",
-      "interes_promedio": 57.0,
-      "cambio_24h": 5.4
+      "interes_promedio": 55.6,
+      "cambio_24h": -17.5
     },
     {
       "palabra_clave": "outfits",
-      "interes_promedio": 21.7,
-      "cambio_24h": 2.9
+      "interes_promedio": 21.9,
+      "cambio_24h": -9.5
     },
     {
       "palabra_clave": "tendencias de moda",
@@ -50,24 +50,24 @@
     {
       "palabra_clave": "streetwear",
       "interes_promedio": 0.0,
-      "cambio_24h": null
+      "cambio_24h": -100.0
     }
   ],
   "deporte": [
     {
       "palabra_clave": "gimnasio",
-      "interes_promedio": 50.0,
-      "cambio_24h": -0.5
+      "interes_promedio": 32.8,
+      "cambio_24h": -24.7
     },
     {
       "palabra_clave": "yoga",
-      "interes_promedio": 23.7,
-      "cambio_24h": -15.4
+      "interes_promedio": 29.3,
+      "cambio_24h": 10.3
     },
     {
       "palabra_clave": "running",
-      "interes_promedio": 22.5,
-      "cambio_24h": -20.6
+      "interes_promedio": 24.8,
+      "cambio_24h": -26.6
     },
     {
       "palabra_clave": "rutina de ejercicio",
@@ -80,5 +80,5 @@
       "cambio_24h": null
     }
   ],
-  "actualizado": "2026-12-31 20:19"
+  "actualizado": "2027-01-01 20:38"
 }
